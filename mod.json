@@ -8,10 +8,10 @@
 	},
 	"id": "dsixp.geodium",
 	"name": "Geodium",
-	"version": "v1.0.1-Alpha",
+	"version": "v1.0.1-alpha",
 	"developer": "DSixP",
 	"description": "Just optimization mod",
 	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
+		"geode.node-ids": ">=1.23.3"
 	}
 }
