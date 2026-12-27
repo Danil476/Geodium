@@ -1,0 +1,17 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "dsixp.geodium",
+	"name": "Geodium",
+	"version": "v1.0.1-Alpha",
+	"developer": "DSixP",
+	"description": "Just optimization mod",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
